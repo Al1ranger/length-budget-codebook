@@ -11,3 +11,5 @@ The contract searches all feasible length vectors under the Kraft inequality. Le
 The fictional fixtures use a five-symbol alphabet and a three-bit codeword limit. The same message takes 9 bits under the ALPHA-heavy frequencies and 13 bits under the BETA-heavy frequencies. The bit strings model the codewords directly.
 
 Install `requirements-dev.txt`, then run `python -m pytest tests -q` and `genvm-lint check contracts/LengthBudgetCodebook.py`.
+
+[Submission](SUBMISSION.md) · [StudioNet proofs](LIVE_PROOFS.md)

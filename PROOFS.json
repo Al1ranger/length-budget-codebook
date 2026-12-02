@@ -1,0 +1,190 @@
+{
+  "network": "StudioNet",
+  "source_commit": "1ac154ddbe9adf826117bb261ea5e55de2ad3ce3",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x262B39bf35962c17976c21540dC2E9F678999Aac",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x6f438580b4d80e2b595d0790621c9ff60dc8eceffccc8839e6363f478f960942",
+      "receipt": {
+        "hash": "0x6f438580b4d80e2b595d0790621c9ff60dc8eceffccc8839e6363f478f960942",
+        "address": "0x1eA1352C95dD300FA450cB203D5F653080e41A23",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 4,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "alpha-heavy",
+      "signer": "0x262B39bf35962c17976c21540dC2E9F678999Aac",
+      "nonce": "0x1",
+      "functionName": "index_report",
+      "args": [
+        "Al1ranger/length-budget-codebook/1ac154ddbe9adf826117bb261ea5e55de2ad3ce3/fixtures/alpha-heavy.json",
+        "414a3d1e56feb52502b4aae83359a0637966e57c2e0facf6c718f41d21d1be5c"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xc5609f5b3edc2e8a2ecd94cc4f9c08d9ffb06f4691dffb81de4401d13c0d6ade",
+      "receipt": {
+        "hash": "0xc5609f5b3edc2e8a2ecd94cc4f9c08d9ffb06f4691dffb81de4401d13c0d6ade",
+        "address": "0x1eA1352C95dD300FA450cB203D5F653080e41A23",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "beta-heavy",
+      "signer": "0x262B39bf35962c17976c21540dC2E9F678999Aac",
+      "nonce": "0x2",
+      "functionName": "index_report",
+      "args": [
+        "Al1ranger/length-budget-codebook/1ac154ddbe9adf826117bb261ea5e55de2ad3ce3/fixtures/beta-heavy.json",
+        "de1518b0b858a5abc22e86854aa02ab2af5c7b0bc5e517f5b54cbb1b17500564"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x086e2d2252e225dad289b96cad81b59d0112c0c8efe7fecfaad1fc7ba8e34579",
+      "receipt": {
+        "hash": "0x086e2d2252e225dad289b96cad81b59d0112c0c8efe7fecfaad1fc7ba8e34579",
+        "address": "0x1eA1352C95dD300FA450cB203D5F653080e41A23",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "reports": {
+    "alpha-heavy": {
+      "record": {
+        "codebook": {
+          "codes": {
+            "ALPHA": "0",
+            "BETA": "100",
+            "DELTA": "101",
+            "EPSILON": "110",
+            "GAMMA": "111"
+          },
+          "status": "READY",
+          "weighted_bits": 43
+        },
+        "counts": [
+          10,
+          5,
+          2,
+          1,
+          3
+        ],
+        "max_bits": 3,
+        "sha256": "414a3d1e56feb52502b4aae83359a0637966e57c2e0facf6c718f41d21d1be5c",
+        "symbols": [
+          "ALPHA",
+          "BETA",
+          "DELTA",
+          "EPSILON",
+          "GAMMA"
+        ],
+        "text": "{\n  \"symbols\": [\"ALPHA\", \"BETA\", \"GAMMA\", \"DELTA\", \"EPSILON\"],\n  \"max_bits\": 3,\n  \"report\": \"The final accepted counts are ten ALPHA, five BETA, three GAMMA, two DELTA, and one EPSILON. The previous equal-frequency pilot is superseded.\"\n}\n",
+        "url": "https://raw.githubusercontent.com/Al1ranger/length-budget-codebook/1ac154ddbe9adf826117bb261ea5e55de2ad3ce3/fixtures/alpha-heavy.json"
+      },
+      "round_trip": {
+        "message": [
+          "ALPHA",
+          "ALPHA",
+          "ALPHA",
+          "BETA",
+          "DELTA"
+        ],
+        "bits": "000100101",
+        "decoded": [
+          "ALPHA",
+          "ALPHA",
+          "ALPHA",
+          "BETA",
+          "DELTA"
+        ]
+      }
+    },
+    "beta-heavy": {
+      "record": {
+        "codebook": {
+          "codes": {
+            "ALPHA": "100",
+            "BETA": "0",
+            "DELTA": "101",
+            "EPSILON": "110",
+            "GAMMA": "111"
+          },
+          "status": "READY",
+          "weighted_bits": 43
+        },
+        "counts": [
+          5,
+          10,
+          2,
+          1,
+          3
+        ],
+        "max_bits": 3,
+        "sha256": "de1518b0b858a5abc22e86854aa02ab2af5c7b0bc5e517f5b54cbb1b17500564",
+        "symbols": [
+          "ALPHA",
+          "BETA",
+          "DELTA",
+          "EPSILON",
+          "GAMMA"
+        ],
+        "text": "{\n  \"symbols\": [\"ALPHA\", \"BETA\", \"GAMMA\", \"DELTA\", \"EPSILON\"],\n  \"max_bits\": 3,\n  \"report\": \"The initial proposal listed ten ALPHA and five BETA, but was superseded. The final accepted counts are five ALPHA, ten BETA, three GAMMA, two DELTA, and one EPSILON.\"\n}\n",
+        "url": "https://raw.githubusercontent.com/Al1ranger/length-budget-codebook/1ac154ddbe9adf826117bb261ea5e55de2ad3ce3/fixtures/beta-heavy.json"
+      },
+      "round_trip": {
+        "message": [
+          "ALPHA",
+          "ALPHA",
+          "ALPHA",
+          "BETA",
+          "DELTA"
+        ],
+        "bits": "1001001000101",
+        "decoded": [
+          "ALPHA",
+          "ALPHA",
+          "ALPHA",
+          "BETA",
+          "DELTA"
+        ]
+      }
+    }
+  },
+  "test_faucets": [
+    {
+      "address": "0x262B39bf35962c17976c21540dC2E9F678999Aac",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x1eA1352C95dD300FA450cB203D5F653080e41A23",
+  "source": {
+    "address": "0x1eA1352C95dD300FA450cB203D5F653080e41A23",
+    "source_match": true,
+    "sha256": "db72dfae96e9d3edab69701bd012181371e81dc7bf192facdea486f038858770"
+  },
+  "verified": true
+}
