@@ -1,0 +1,5 @@
+{
+  "symbols": ["ALPHA", "BETA", "GAMMA", "DELTA", "EPSILON"],
+  "max_bits": 3,
+  "report": "The initial proposal listed ten ALPHA and five BETA, but was superseded. The final accepted counts are five ALPHA, ten BETA, three GAMMA, two DELTA, and one EPSILON."
+}

@@ -1,0 +1,5 @@
+{
+  "symbols": ["ALPHA", "BETA", "GAMMA", "DELTA", "EPSILON"],
+  "max_bits": 3,
+  "report": "The final accepted counts are ten ALPHA, five BETA, three GAMMA, two DELTA, and one EPSILON. The previous equal-frequency pilot is superseded."
+}
